@@ -3,7 +3,7 @@
 # Hi 👋 I'm Anupam Sahoo  
 ### Enterprise Technology Leader | Cloud & Digital Transformation Strategist | Head of Technology | Scaling Engineering & Business Impact
 
-<img src="https://readme-typing-svg.herokuapp.com/?lines=15%2B+Years+in+Tech;Cloud+%7C+Full+Stack+%7C+DevOps;AWS+%7C+Azure+%7C+GCP;React+%7C+Laravel+%7C+Node;Building+Scalable+Systems&center=true&width=600&height=45">
+<img src="https://readme-typing-svg.herokuapp.com/?lines=16%2B+Years+in+Tech;Cloud+%7C+Full+Stack+%7C+DevOps;AWS+%7C+Azure+%7C+GCP;React+%7C+Laravel+%7C+Node;Building+Scalable+Systems&center=true&width=600&height=45">
 
 </div>
 
