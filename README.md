@@ -1,7 +1,7 @@
 <div align="center">
 
 # Hi 👋 I'm Anupam Sahoo  
-### 🚀 Head of Technology | Enterprise Architect | Full-Stack Engineer
+### Enterprise Technology Leader | Cloud & Digital Transformation Strategist | Head of Technology | Scaling Engineering & Business Impact
 
 <img src="https://readme-typing-svg.herokuapp.com/?lines=15%2B+Years+in+Tech;Cloud+%7C+Full+Stack+%7C+DevOps;AWS+%7C+Azure+%7C+GCP;React+%7C+Laravel+%7C+Node;Building+Scalable+Systems&center=true&width=600&height=45">
 
