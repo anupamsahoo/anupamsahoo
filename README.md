@@ -1,7 +1,7 @@
 <div align="center">
 
 # Hi 👋 I'm Anupam Sahoo  
-### Enterprise Technology Leader | Cloud & Digital Transformation Strategist | Head of Technology | Scaling Engineering & Business Impact
+### Enterprise Technology Leader | Cloud & Digital Transformation Strategist | Vice President - Technology | Scaling Engineering & Business Impact
 
 <img src="https://readme-typing-svg.herokuapp.com/?lines=16%2B+Years+in+Tech;Cloud+%7C+Full+Stack+%7C+DevOps;AWS+%7C+Azure+%7C+GCP;React+%7C+Laravel+%7C+Node;Building+Scalable+Systems&center=true&width=600&height=45">
 
@@ -12,7 +12,7 @@
 ## 🧠 About Me
 
 - 👨‍💻 15+ years of experience in **enterprise architecture & product engineering**
-- 🏢 Currently: **Head of Technology / AVP Technology**
+- 🏢 Currently: **Vice President of Technology / AVP Technology**
 - 🌍 Worked with startups, agencies & global enterprises
 - ☁️ Architected solutions on **AWS, Azure & GCP**
 - 📈 Led cross-functional teams (frontend, backend, DevOps, QA)
